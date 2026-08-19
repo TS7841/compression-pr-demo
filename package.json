@@ -1,0 +1,14 @@
+﻿{
+  "name": "compression-pr-demo",
+  "version": "1.0.0",
+  "description": "Demo app showing enabling HTTP compression",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "start:prod": "NODE_ENV=production node index.js"
+  },
+  "dependencies": {
+    "compression": "^1.7.4",
+    "express": "^4.18.2"
+  }
+}
