@@ -2,11 +2,9 @@
 const compression = require('compression');
 const app = express();
 
-// Enable gzip/Brotli-compatible compression in production
+// Enable gzip/Brotli-compatible compression (always enabled for demo)
 // Compression is lightweight and yields large bandwidth and latency wins for text responses
-if (process.env.NODE_ENV === 'production') {
-  app.use(compression());
-}
+app.use(compression());
 
 app.get('/', (req, res) => {
   // Example response that benefits from compression
